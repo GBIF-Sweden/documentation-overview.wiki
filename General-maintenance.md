@@ -1,5 +1,6 @@
 ### Bump IPT if necessary
-https://ipt.gbif.org/manual/en/ipt/latest/releases
+- https://ipt.gbif.org/manual/en/ipt/latest/releases
+- Update outdated _Darwin Core Types and Extensions_ and _Data packages_ from the **Administration** menu
 
 ### Bump dependencies for gbif.se
 Run `make bump-deps`
